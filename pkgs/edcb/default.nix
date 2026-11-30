@@ -10,13 +10,13 @@
 
 stdenv.mkDerivation rec {
   pname = "edcb";
-  version = "work-plus-s-260904";
+  version = "work-plus-s-261128";
 
   src = fetchFromGitHub {
     owner = "xtne6f";
     repo = "EDCB";
     rev = version;
-    hash = "sha256-XoPyWJA+LknTJpdQSdhICyHV/P1p+E2NhAfHLr/ghhs=";
+    hash = "sha256-UA5meCc4y7Wr4CJO/1FJU8e9W7MAg+a9D4cuvpdPrgI=";
   };
 
   buildInputs = [
