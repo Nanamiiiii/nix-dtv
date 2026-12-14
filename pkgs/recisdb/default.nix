@@ -10,17 +10,17 @@
 
 rustPlatform.buildRustPackage {
   pname = "recisdb";
-  version = "1.3.0-unstable-2026-09-27";
+  version = "1.4.0-unstable-2026-12-12";
 
   src = fetchFromGitHub {
     owner = "kazuki0824";
     repo = "recisdb-rs";
-    rev = "d30c6b5e4724508840504747df89b4d4defaa944";
+    rev = "166b61fa7d14bc7f98f8b5137f64fd9fe7496214";
     fetchSubmodules = true;
-    hash = "sha256-Os3pf0WdkO9dk/ccoTLwV95ooVonIzfhe2MFekVvUwE=";
+    hash = "sha256-sRvt8uPCPb3kfhN0pgxngCGRWIcYmu89dBjTpY6fXEo=";
   };
 
-  cargoHash = "sha256-8UAs1N44+3dVSdgHGGVl32+KMMVrur1j06yMpxxQz2s=";
+  cargoHash = "sha256-30jsf3ZP23/3QGMp/3M5Zpf8dUnbMMYtmFESdFP5OKE=";
 
   nativeBuildInputs = [
     cmake
